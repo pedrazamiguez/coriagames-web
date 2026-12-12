@@ -3,89 +3,133 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("coriagames_theme") || "system";
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var dark = theme === "dark" || (theme === "system" && prefersDark);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        var lang = localStorage.getItem("coriagames_lang") || ((navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+        document.documentElement.lang = lang;
+      } catch (error) {}
+    })();
+  </script>
   <title>Privacy Policy — Coria Games</title>
+  <meta name="description" content="How Coria Games handles information across its Android games." data-i18n-content="meta.privacy.description">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
 </head>
-<body>
+<body data-page="privacy">
   <div class="wrap">
-    <header>
+    <header class="site-header">
       <a class="brand" href="/">Coria<span>Games</span></a>
-      <nav>
-        <a href="/">Games</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+      <nav class="site-nav">
+        <a href="/#games" data-i18n="nav.games">Games</a>
+        <a href="/privacy" aria-current="page" data-i18n="nav.privacy">Privacy</a>
+        <a href="/terms" data-i18n="nav.terms">Terms</a>
       </nav>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Select language" data-i18n-aria-label="controls.language">
+          <button type="button" class="lang-btn" data-lang-option="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-option="es" aria-pressed="false">ES</button>
+        </div>
+        <div class="theme-switch" role="group" aria-label="Colour theme" data-i18n-aria-label="controls.theme">
+          <button type="button" class="theme-btn" data-theme-option="system" aria-pressed="true" aria-label="System theme" title="System theme" data-i18n-aria-label="theme.system" data-i18n-title="theme.system">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <path d="M8 20h8M12 16v4"></path>
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" aria-label="Light theme" title="Light theme" data-i18n-aria-label="theme.light" data-i18n-title="theme.light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme" data-i18n-aria-label="theme.dark" data-i18n-title="theme.dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
     </header>
 
     <main class="prose">
-      <h1>Privacy Policy</h1>
-      <p class="updated">Last updated: December 11, 2026</p>
+      <h1 data-i18n="privacy.title">Privacy Policy</h1>
+      <p class="updated" data-i18n="privacy.updated">Last updated: December 11, 2026</p>
+      <p class="operator-note" data-i18n="footer.operator">Coria Games is an independent game label operated by Andrés Pedraza Míguez.</p>
 
-      <p>
+      <p data-i18n-html="privacy.intro">
         This Privacy Policy explains how <strong>Coria Games</strong> handles information across all
         Android applications published under the <code>eu.coriagames.*</code> package namespace.
       </p>
 
-      <h2>1. No Accounts &amp; No Custom Servers</h2>
-      <p>
+      <h2 data-i18n="privacy.s1.title">1. No Accounts &amp; No Custom Servers</h2>
+      <p data-i18n="privacy.s1.body">
         We do not require account registration and we do not operate backend servers that collect,
         store, or sell your personal data. Game settings and progress are stored locally on your device
         (and optionally backed up by Android Auto Backup).
       </p>
 
-      <h2>2. Advertising (Google AdMob) &amp; Consent</h2>
-      <p>
+      <h2 data-i18n="privacy.s2.title">2. Advertising (Google AdMob) &amp; Consent</h2>
+      <p data-i18n-html="privacy.s2.body1">
         Our free games display ads provided by <strong>Google AdMob</strong>. Depending on your region
         (including the EEA and UK) and your consent choices made via Google's User Messaging Platform (UMP),
         Google may process device identifiers, approximate location, and ad-interaction diagnostics to serve
         personalized or non-personalized ads and prevent fraud.
       </p>
-      <p>
+      <p data-i18n-html="privacy.s2.body2">
         You can review or withdraw your ad consent at any time inside any Coria Games app via
         <strong>Settings &rarr; Privacy Options</strong>. Learn more in
         <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google's Advertising Policy</a>.
       </p>
 
-      <h2>3. In-App Purchases (Google Play Billing)</h2>
-      <p>
+      <h2 data-i18n="privacy.s3.title">3. In-App Purchases (Google Play Billing)</h2>
+      <p data-i18n="privacy.s3.body">
         Optional one-time purchases (such as "Remove Ads") are processed entirely by Google Play.
         Coria Games never receives or stores your payment card or billing details.
       </p>
 
-      <h2>4. Google Play Games Services (Optional)</h2>
-      <p>
+      <h2 data-i18n="privacy.s4.title">4. Google Play Games Services (Optional)</h2>
+      <p data-i18n-html="privacy.s4.body">
         If you choose to use Google Play Games Services for leaderboards, achievements, or cloud save
         snapshots, Google processes your Play Games profile and game progress under
         <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
       </p>
 
-      <h2>5. In-House Game Catalog</h2>
-      <p>
+      <h2 data-i18n="privacy.s5.title">5. In-House Game Catalog</h2>
+      <p data-i18n-html="privacy.s5.body">
         Our apps may fetch a static, non-personalized catalog file from <code>https://coriagames.eu/catalog.json</code>
         to display other Coria Games titles. No personal identifiers are sent in this request.
       </p>
 
-      <h2>6. Children's Privacy</h2>
-      <p>
+      <h2 data-i18n="privacy.s6.title">6. Children's Privacy</h2>
+      <p data-i18n="privacy.s6.body">
         Our games are designed for general audiences and do not knowingly collect personal information from
         children under 13 (or the applicable age of digital consent in your country).
       </p>
 
-      <h2>7. Contact</h2>
-      <p>
+      <h2 data-i18n="privacy.s7.title">7. Contact</h2>
+      <p data-i18n-html="privacy.s7.body">
         For privacy inquiries or data requests, email
         <a href="mailto:hello@coriagames.eu">hello@coriagames.eu</a>.
       </p>
     </main>
 
-    <footer>
-      <span>&copy; 2026 Coria Games</span>
-      <div class="links">
-        <a href="/">Home</a>
-        <a href="/terms">Terms of Use</a>
+    <footer class="site-footer">
+      <div class="footer-info">
+        <span>&copy; <span data-current-year>2026</span> Coria Games</span>
+        <p class="operator" data-i18n="footer.operator">Coria Games is an independent game label operated by Andrés Pedraza Míguez.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="/terms" data-i18n="footer.terms">Terms of Use</a>
+        <a href="mailto:hello@coriagames.eu">hello@coriagames.eu</a>
       </div>
     </footer>
   </div>

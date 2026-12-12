@@ -1,0 +1,380 @@
+/* Coria Games — shared site behaviour
+   Theme (system/light/dark), language (EN/ES), and catalog.json rendering. */
+
+(function () {
+  "use strict";
+
+  var LANG_KEY = "coriagames_lang";
+  var THEME_KEY = "coriagames_theme";
+  var DARK_QUERY = "(prefers-color-scheme: dark)";
+
+  var I18N = {
+    en: {
+      "meta.index.title": "Coria Games — Clean Android Puzzle & Classic Games",
+      "meta.index.description": "Independent Android studio crafting fast, clean, offline-friendly puzzle and classic games.",
+      "meta.privacy.title": "Privacy Policy — Coria Games",
+      "meta.privacy.description": "How Coria Games handles information across its Android games.",
+      "meta.terms.title": "Terms of Use — Coria Games",
+      "meta.terms.description": "Terms of use for Android games published by Coria Games.",
+
+      "nav.games": "Games",
+      "nav.privacy": "Privacy",
+      "nav.terms": "Terms",
+
+      "hero.pill": "Independent Android Studio",
+      "hero.title": "Classic games, built clean.",
+      "hero.subtitle": "Timeless puzzle and logic games engineered for fast sessions, crisp readability, offline play, and zero account friction.",
+
+      "games.heading": "Our Games",
+      "games.empty.title": "First titles in development.",
+      "games.empty.body": "Our upcoming Android games are currently in production and will appear here as soon as they launch on Google Play.",
+      "games.playCta": "Get on Google Play",
+
+      "controls.language": "Select language",
+      "controls.theme": "Colour theme",
+      "theme.system": "System theme",
+      "theme.light": "Light theme",
+      "theme.dark": "Dark theme",
+
+      "footer.operator": "Coria Games is an independent game label operated by Andrés Pedraza Míguez.",
+      "footer.privacy": "Privacy Policy",
+      "footer.terms": "Terms of Use",
+
+      "privacy.title": "Privacy Policy",
+      "privacy.updated": "Last updated: December 11, 2026",
+      "privacy.intro": "This Privacy Policy explains how <strong>Coria Games</strong> handles information across all Android applications published under the <code>eu.coriagames.*</code> package namespace.",
+      "privacy.s1.title": "1. No Accounts & No Custom Servers",
+      "privacy.s1.body": "We do not require account registration and we do not operate backend servers that collect, store, or sell your personal data. Game settings and progress are stored locally on your device (and optionally backed up by Android Auto Backup).",
+      "privacy.s2.title": "2. Advertising (Google AdMob) & Consent",
+      "privacy.s2.body1": "Our free games display ads provided by <strong>Google AdMob</strong>. Depending on your region (including the EEA and UK) and your consent choices made via Google&rsquo;s User Messaging Platform (UMP), Google may process device identifiers, approximate location, and ad-interaction diagnostics to serve personalized or non-personalized ads and prevent fraud.",
+      "privacy.s2.body2": "You can review or withdraw your ad consent at any time inside any Coria Games app via <strong>Settings &rarr; Privacy Options</strong>. Learn more in <a href='https://policies.google.com/technologies/ads' target='_blank' rel='noopener'>Google&rsquo;s Advertising Policy</a>.",
+      "privacy.s3.title": "3. In-App Purchases (Google Play Billing)",
+      "privacy.s3.body": "Optional one-time purchases (such as “Remove Ads”) are processed entirely by Google Play. Coria Games never receives or stores your payment card or billing details.",
+      "privacy.s4.title": "4. Google Play Games Services (Optional)",
+      "privacy.s4.body": "If you choose to use Google Play Games Services for leaderboards, achievements, or cloud save snapshots, Google processes your Play Games profile and game progress under <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Google&rsquo;s Privacy Policy</a>.",
+      "privacy.s5.title": "5. In-House Game Catalog",
+      "privacy.s5.body": "Our apps may fetch a static, non-personalized catalog file from <code>https://coriagames.eu/catalog.json</code> to display other Coria Games titles. No personal identifiers are sent in this request.",
+      "privacy.s6.title": "6. Children's Privacy",
+      "privacy.s6.body": "Our games are designed for general audiences and do not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your country).",
+      "privacy.s7.title": "7. Contact",
+      "privacy.s7.body": "For privacy inquiries or data requests, email <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
+
+      "terms.title": "Terms of Use",
+      "terms.updated": "Last updated: December 11, 2026",
+      "terms.intro": "By downloading or playing any Android application published by <strong>Coria Games</strong> (<code>eu.coriagames.*</code>), you agree to these terms.",
+      "terms.s1.title": "1. License",
+      "terms.s1.body": "We grant you a limited, non-exclusive, non-transferable, revocable license to use our games for personal, non-commercial entertainment.",
+      "terms.s2.title": "2. In-App Purchases & Refunds",
+      "terms.s2.body": "One-time purchases (such as “Remove Ads”) are billed and managed through Google Play. Refund requests are subject to Google Play’s refund policies.",
+      "terms.s3.title": "3. Fair Play",
+      "terms.s3.body": "You agree not to reverse-engineer, tamper with, or manipulate scores submitted to Google Play Games leaderboards.",
+      "terms.s4.title": "4. Disclaimer",
+      "terms.s4.body": "Our games are provided “as is” without warranties of any kind. To the maximum extent permitted by applicable law, Coria Games is not liable for indirect or incidental damages arising from app use.",
+      "terms.s5.title": "5. Contact",
+      "terms.s5.body": "Questions about these terms? Email <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>."
+    },
+
+    es: {
+      "meta.index.title": "Coria Games — Juegos clásicos y de ingenio para Android",
+      "meta.index.description": "Estudio Android independiente que crea juegos de ingenio y clásicos rápidos, cuidados y jugables sin conexión.",
+      "meta.privacy.title": "Política de Privacidad — Coria Games",
+      "meta.privacy.description": "Cómo trata Coria Games la información en sus juegos para Android.",
+      "meta.terms.title": "Condiciones de Uso — Coria Games",
+      "meta.terms.description": "Condiciones de uso de los juegos para Android publicados por Coria Games.",
+
+      "nav.games": "Juegos",
+      "nav.privacy": "Privacidad",
+      "nav.terms": "Condiciones",
+
+      "hero.pill": "Estudio Android independiente",
+      "hero.title": "Juegos clásicos, bien hechos.",
+      "hero.subtitle": "Juegos de ingenio y lógica de siempre, pensados para partidas rápidas, una lectura nítida, jugar sin conexión y cero fricción con cuentas.",
+
+      "games.heading": "Nuestros juegos",
+      "games.empty.title": "Primeros títulos en desarrollo.",
+      "games.empty.body": "Nuestros próximos juegos para Android están en producción y aparecerán aquí en cuanto se publiquen en Google Play.",
+      "games.playCta": "Descargar en Google Play",
+
+      "controls.language": "Seleccionar idioma",
+      "controls.theme": "Tema de color",
+      "theme.system": "Tema del sistema",
+      "theme.light": "Tema claro",
+      "theme.dark": "Tema oscuro",
+
+      "footer.operator": "Coria Games es un sello independiente de videojuegos operado por Andrés Pedraza Míguez.",
+      "footer.privacy": "Política de Privacidad",
+      "footer.terms": "Condiciones de Uso",
+
+      "privacy.title": "Política de Privacidad",
+      "privacy.updated": "Última actualización: 11 de diciembre de 2026",
+      "privacy.intro": "Esta Política de Privacidad explica cómo <strong>Coria Games</strong> trata la información en todas las aplicaciones de Android publicadas bajo el espacio de nombres <code>eu.coriagames.*</code>.",
+      "privacy.s1.title": "1. Sin cuentas y sin servidores propios",
+      "privacy.s1.body": "No exigimos crear una cuenta ni mantenemos servidores que recopilen, almacenen o vendan tus datos personales. Los ajustes y el progreso del juego se guardan en tu dispositivo (y, opcionalmente, en la copia de seguridad de Android Auto Backup).",
+      "privacy.s2.title": "2. Publicidad (Google AdMob) y consentimiento",
+      "privacy.s2.body1": "Nuestros juegos gratuitos muestran anuncios de <strong>Google AdMob</strong>. Según tu región (incluidos el EEE y el Reino Unido) y tus decisiones de consentimiento en la Plataforma de Mensajes para Usuarios (UMP) de Google, Google puede tratar identificadores del dispositivo, ubicación aproximada y diagnósticos de interacción con los anuncios para mostrar anuncios personalizados o no personalizados y prevenir el fraude.",
+      "privacy.s2.body2": "Puedes revisar o retirar tu consentimiento publicitario en cualquier momento desde cualquier juego de Coria Games en <strong>Ajustes &rarr; Opciones de privacidad</strong>. Más información en la <a href='https://policies.google.com/technologies/ads' target='_blank' rel='noopener'>Política de Publicidad de Google</a>.",
+      "privacy.s3.title": "3. Compras integradas (Google Play Billing)",
+      "privacy.s3.body": "Las compras únicas opcionales (como «Quitar anuncios») se procesan íntegramente a través de Google Play. Coria Games nunca recibe ni almacena los datos de tu tarjeta de pago o de facturación.",
+      "privacy.s4.title": "4. Google Play Games Services (opcional)",
+      "privacy.s4.body": "Si decides usar Google Play Games Services para clasificaciones, logros o partidas guardadas en la nube, Google tratará tu perfil de Play Games y tu progreso de juego conforme a la <a href='https://policies.google.com/privacy' target='_blank' rel='noopener'>Política de Privacidad de Google</a>.",
+      "privacy.s5.title": "5. Catálogo de juegos interno",
+      "privacy.s5.body": "Nuestras apps pueden descargar un catálogo estático y no personalizado desde <code>https://coriagames.eu/catalog.json</code> para mostrar otros títulos de Coria Games. Esa petición no envía ningún identificador personal.",
+      "privacy.s6.title": "6. Privacidad de menores",
+      "privacy.s6.body": "Nuestros juegos están pensados para un público general y no recopilan conscientemente información personal de menores de 13 años (o de la edad de consentimiento digital aplicable en tu país).",
+      "privacy.s7.title": "7. Contacto",
+      "privacy.s7.body": "Para consultas de privacidad o solicitudes sobre tus datos, escribe a <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
+
+      "terms.title": "Condiciones de Uso",
+      "terms.updated": "Última actualización: 11 de diciembre de 2026",
+      "terms.intro": "Al descargar o jugar a cualquier aplicación de Android publicada por <strong>Coria Games</strong> (<code>eu.coriagames.*</code>), aceptas estas condiciones.",
+      "terms.s1.title": "1. Licencia",
+      "terms.s1.body": "Te concedemos una licencia limitada, no exclusiva, intransferible y revocable para usar nuestros juegos con fines de entretenimiento personal y no comercial.",
+      "terms.s2.title": "2. Compras integradas y reembolsos",
+      "terms.s2.body": "Las compras únicas (como «Quitar anuncios») se facturan y gestionan a través de Google Play. Las solicitudes de reembolso se rigen por las políticas de reembolso de Google Play.",
+      "terms.s3.title": "3. Juego limpio",
+      "terms.s3.body": "Te comprometes a no aplicar ingeniería inversa, manipular ni alterar las puntuaciones enviadas a las clasificaciones de Google Play Games.",
+      "terms.s4.title": "4. Exención de responsabilidad",
+      "terms.s4.body": "Nuestros juegos se ofrecen «tal cual», sin garantías de ningún tipo. En la máxima medida permitida por la ley aplicable, Coria Games no se hace responsable de daños indirectos o incidentales derivados del uso de las apps.",
+      "terms.s5.title": "5. Contacto",
+      "terms.s5.body": "¿Tienes dudas sobre estas condiciones? Escribe a <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>."
+    }
+  };
+
+  var mediaQuery = window.matchMedia ? window.matchMedia(DARK_QUERY) : null;
+  var catalog = null;
+  var currentLang = "en";
+
+  function readStorage(key) {
+    try {
+      return window.localStorage.getItem(key);
+    } catch (error) {
+      return null;
+    }
+  }
+
+  function writeStorage(key, value) {
+    try {
+      window.localStorage.setItem(key, value);
+    } catch (error) {
+      /* Storage can be unavailable in private modes; the page still works. */
+    }
+  }
+
+  function detectLang() {
+    var saved = readStorage(LANG_KEY);
+    if (saved === "en" || saved === "es") return saved;
+    var browserLang = (navigator.language || "en").toLowerCase();
+    return browserLang.indexOf("es") === 0 ? "es" : "en";
+  }
+
+  function translate(key, lang) {
+    var dictionary = I18N[lang] || I18N.en;
+    if (Object.prototype.hasOwnProperty.call(dictionary, key)) return dictionary[key];
+    if (Object.prototype.hasOwnProperty.call(I18N.en, key)) return I18N.en[key];
+    return "";
+  }
+
+  function each(selector, callback) {
+    var nodes = document.querySelectorAll(selector);
+    for (var i = 0; i < nodes.length; i++) callback(nodes[i]);
+  }
+
+  function applyTranslations(lang) {
+    each("[data-i18n]", function (element) {
+      element.textContent = translate(element.getAttribute("data-i18n"), lang);
+    });
+    each("[data-i18n-html]", function (element) {
+      element.innerHTML = translate(element.getAttribute("data-i18n-html"), lang);
+    });
+    each("[data-i18n-aria-label]", function (element) {
+      element.setAttribute("aria-label", translate(element.getAttribute("data-i18n-aria-label"), lang));
+    });
+    each("[data-i18n-title]", function (element) {
+      element.setAttribute("title", translate(element.getAttribute("data-i18n-title"), lang));
+    });
+    each("[data-i18n-content]", function (element) {
+      element.setAttribute("content", translate(element.getAttribute("data-i18n-content"), lang));
+    });
+
+    var page = document.body.getAttribute("data-page") || "index";
+    document.title = translate("meta." + page + ".title", lang);
+  }
+
+  function setLanguage(lang, persist) {
+    if (lang !== "en" && lang !== "es") lang = "en";
+    currentLang = lang;
+    document.documentElement.lang = lang;
+    if (persist) writeStorage(LANG_KEY, lang);
+
+    each("[data-lang-option]", function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-lang-option") === lang ? "true" : "false");
+    });
+
+    applyTranslations(lang);
+    renderGames(lang);
+  }
+
+  function themePreference() {
+    var saved = readStorage(THEME_KEY);
+    return saved === "light" || saved === "dark" ? saved : "system";
+  }
+
+  function resolvedTheme(preference) {
+    if (preference === "light" || preference === "dark") return preference;
+    return mediaQuery && mediaQuery.matches ? "dark" : "light";
+  }
+
+  function applyTheme(preference, persist) {
+    if (preference !== "light" && preference !== "dark") preference = "system";
+    document.documentElement.setAttribute("data-theme", resolvedTheme(preference));
+    if (persist) writeStorage(THEME_KEY, preference);
+
+    each("[data-theme-option]", function (button) {
+      button.setAttribute("aria-pressed", button.getAttribute("data-theme-option") === preference ? "true" : "false");
+    });
+  }
+
+  function gameTitle(game, lang) {
+    if (game.title) return game.title[lang] || game.title.en || game.slug || "";
+    return game.slug || "";
+  }
+
+  function gameTagline(game, lang) {
+    if (!game.tagline) return "";
+    return game.tagline[lang] || game.tagline.en || "";
+  }
+
+  function renderEmptyState(container, lang) {
+    var empty = document.createElement("div");
+    empty.className = "empty-state";
+
+    var title = document.createElement("strong");
+    title.textContent = translate("games.empty.title", lang);
+    empty.appendChild(title);
+    empty.appendChild(document.createElement("br"));
+    empty.appendChild(document.createTextNode(translate("games.empty.body", lang)));
+
+    container.appendChild(empty);
+  }
+
+  function renderGames(lang) {
+    var container = document.getElementById("games-list");
+    if (!container) return;
+
+    var games = catalog && catalog.games ? catalog.games : [];
+    var active = [];
+    for (var i = 0; i < games.length; i++) {
+      if (games[i] && games[i].active) active.push(games[i]);
+    }
+
+    while (container.firstChild) container.removeChild(container.firstChild);
+
+    if (active.length === 0) {
+      renderEmptyState(container, lang);
+      return;
+    }
+
+    for (var j = 0; j < active.length; j++) {
+      var game = active[j];
+      var card = document.createElement("article");
+      card.className = "game-card";
+
+      var header = document.createElement("div");
+      header.className = "game-card-header";
+
+      if (game.iconUrl) {
+        var icon = document.createElement("img");
+        icon.className = "game-icon";
+        icon.src = game.iconUrl;
+        icon.alt = "";
+        icon.width = 52;
+        icon.height = 52;
+        icon.loading = "lazy";
+        header.appendChild(icon);
+      }
+
+      var title = document.createElement("h3");
+      title.textContent = gameTitle(game, lang);
+      header.appendChild(title);
+      card.appendChild(header);
+
+      var tagline = gameTagline(game, lang);
+      if (tagline) {
+        var paragraph = document.createElement("p");
+        paragraph.textContent = tagline;
+        card.appendChild(paragraph);
+      }
+
+      if (game.packageId) {
+        var cta = document.createElement("a");
+        cta.className = "btn";
+        cta.href = "https://play.google.com/store/apps/details?id=" + encodeURIComponent(game.packageId);
+        cta.target = "_blank";
+        cta.rel = "noopener";
+        cta.textContent = translate("games.playCta", lang);
+        card.appendChild(cta);
+      }
+
+      container.appendChild(card);
+    }
+  }
+
+  function loadCatalog() {
+    if (!document.getElementById("games-list") || !window.fetch) return;
+
+    window.fetch("/catalog.json", { cache: "no-cache" })
+      .then(function (response) {
+        return response.ok ? response.json() : null;
+      })
+      .then(function (data) {
+        catalog = data;
+        renderGames(currentLang);
+      })
+      .catch(function () {
+        catalog = null;
+        renderGames(currentLang);
+      });
+  }
+
+  function setCurrentYear() {
+    var year = String(new Date().getFullYear());
+    each("[data-current-year]", function (element) {
+      element.textContent = year;
+    });
+  }
+
+  function bindControls() {
+    each("[data-lang-option]", function (button) {
+      button.addEventListener("click", function () {
+        setLanguage(button.getAttribute("data-lang-option"), true);
+      });
+    });
+
+    each("[data-theme-option]", function (button) {
+      button.addEventListener("click", function () {
+        applyTheme(button.getAttribute("data-theme-option"), true);
+      });
+    });
+  }
+
+  function onSystemThemeChange() {
+    if (themePreference() === "system") applyTheme("system", false);
+  }
+
+  function init() {
+    currentLang = detectLang();
+    setLanguage(currentLang, false);
+    applyTheme(themePreference(), false);
+    bindControls();
+    setCurrentYear();
+    loadCatalog();
+
+    if (mediaQuery) {
+      if (mediaQuery.addEventListener) mediaQuery.addEventListener("change", onSystemThemeChange);
+      else if (mediaQuery.addListener) mediaQuery.addListener(onSystemThemeChange);
+    }
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  else init();
+})();
