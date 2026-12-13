@@ -88,7 +88,7 @@
 
       "hero.pill": "Estudio Android independiente",
       "hero.title": "Juegos clásicos, bien hechos.",
-      "hero.subtitle": "Juegos de ingenio y lógica de siempre, pensados para partidas rápidas, una lectura nítida, jugar sin conexión y cero fricción con cuentas.",
+      "hero.subtitle": "Juegos de ingenio y lógica de siempre, pensados para partidas rápidas, una lectura nítida, jugar sin conexión y cero fricción con inicios de sesión.",
 
       "games.heading": "Nuestros juegos",
       "games.empty.title": "Primeros títulos en desarrollo.",
