@@ -16,6 +16,8 @@
       "meta.privacy.description": "How Coria Games handles information across its Android games.",
       "meta.terms.title": "Terms of Use — Coria Games",
       "meta.terms.description": "Terms of use for Android games published by Coria Games.",
+      "meta.hexsweep.title": "HexSweep: Hex Minesweeper — Coria Games",
+      "meta.hexsweep.description": "No-guess Minesweeper with Classic Square, Hex grids, and Daily Speedruns.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -71,7 +73,27 @@
       "terms.s4.title": "4. Disclaimer",
       "terms.s4.body": "Our games are provided “as is” without warranties of any kind. To the maximum extent permitted by applicable law, Coria Games is not liable for indirect or incidental damages arising from app use.",
       "terms.s5.title": "5. Contact",
-      "terms.s5.body": "Questions about these terms? Email <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>."
+      "terms.s5.body": "Questions about these terms? Email <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
+
+      "hexsweep.status": "Closed Testing on Google Play",
+      "hexsweep.title": "HexSweep: Hex Minesweeper",
+      "hexsweep.shortDescription": "No-guess Minesweeper with Classic Square, Hex grids, and Daily Speedruns.",
+      "hexsweep.cta.play": "View on Google Play",
+      "hexsweep.screenshots.heading": "Screenshots",
+      "hexsweep.screenshots.s1Alt": "HexSweep core board with 100% logic-solvable minesweeper puzzles",
+      "hexsweep.screenshots.s2Alt": "HexSweep hexagonal grid mode with 6 neighbors",
+      "hexsweep.screenshots.s3Alt": "HexSweep Daily Speedrun mode and streak progression",
+      "hexsweep.screenshots.s4Alt": "HexSweep Classic Square and Hex grid modes with difficulty options",
+      "hexsweep.screenshots.s5Alt": "HexSweep offline play with clean interface and Play Games support",
+      "hexsweep.about.heading": "About HexSweep",
+      "hexsweep.about.p1": "HexSweep is a no-guess Minesweeper puzzle game with Classic Square and Hexagonal grids.",
+      "hexsweep.about.p2": "Every board is built to be solved by pure logic from your very first tap, with zero 50/50 coin flips.",
+      "hexsweep.features.heading": "Features",
+      "hexsweep.features.f1": "100% logic-solvable boards: enjoy fair puzzles across Easy, Medium, Hard, and Expert difficulties.",
+      "hexsweep.features.f2": "Two grid modes: Classic Square (8 neighbors) and Hexagonal (6 neighbors) in one clean experience.",
+      "hexsweep.features.f3": "Daily Speedrun: play the same daily board as everyone else, race the clock, and build your streak.",
+      "hexsweep.features.f4": "Helpful rescues: defuse a mine once per board to keep your run alive, or use Safe Radar to highlight a guaranteed safe cell.",
+      "hexsweep.features.f5": "Play offline anytime with crisp audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves."
     },
 
     es: {
@@ -81,6 +103,8 @@
       "meta.privacy.description": "Cómo trata Coria Games la información en sus juegos para Android.",
       "meta.terms.title": "Condiciones de Uso — Coria Games",
       "meta.terms.description": "Condiciones de uso de los juegos para Android publicados por Coria Games.",
+      "meta.hexsweep.title": "HexSweep: Buscaminas hexagonal — Coria Games",
+      "meta.hexsweep.description": "Buscaminas 100 % lógica con tableros clásico y hexagonal y reto diario.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -136,7 +160,27 @@
       "terms.s4.title": "4. Exención de responsabilidad",
       "terms.s4.body": "Nuestros juegos se ofrecen «tal cual», sin garantías de ningún tipo. En la máxima medida permitida por la ley aplicable, Coria Games no se hace responsable de daños indirectos o incidentales derivados del uso de las apps.",
       "terms.s5.title": "5. Contacto",
-      "terms.s5.body": "¿Tienes dudas sobre estas condiciones? Escribe a <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>."
+      "terms.s5.body": "¿Tienes dudas sobre estas condiciones? Escribe a <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
+
+      "hexsweep.status": "Prueba cerrada en Google Play",
+      "hexsweep.title": "HexSweep: Buscaminas hexagonal",
+      "hexsweep.shortDescription": "Buscaminas 100 % lógica con tableros clásico y hexagonal y reto diario.",
+      "hexsweep.cta.play": "Ver en Google Play",
+      "hexsweep.screenshots.heading": "Capturas de pantalla",
+      "hexsweep.screenshots.s1Alt": "Tablero principal de HexSweep con puzles de buscaminas 100 % deducibles",
+      "hexsweep.screenshots.s2Alt": "Modo de cuadrícula hexagonal de HexSweep con 6 vecinos",
+      "hexsweep.screenshots.s3Alt": "Modo Reto diario de HexSweep y racha diaria",
+      "hexsweep.screenshots.s4Alt": "Modos cuadrado clásico y hexagonal de HexSweep con varias dificultades",
+      "hexsweep.screenshots.s5Alt": "Juego sin conexión en HexSweep con interfaz limpia y Google Play Games",
+      "hexsweep.about.heading": "Sobre HexSweep",
+      "hexsweep.about.p1": "HexSweep es un buscaminas de lógica pura con tableros clásico y hexagonal.",
+      "hexsweep.about.p2": "Cada tablero se resuelve por pura lógica desde el primer toque, sin lanzamientos al 50/50 ni depender de la suerte.",
+      "hexsweep.features.heading": "Características",
+      "hexsweep.features.f1": "Tableros 100 % deducibles: disfruta de partidas justas en cuatro dificultades, de Fácil a Experto.",
+      "hexsweep.features.f2": "Dos modos de cuadrícula: cuadrada clásica (8 vecinos) y hexagonal (6 vecinos) en una experiencia limpia.",
+      "hexsweep.features.f3": "Reto diario: juega el mismo tablero que el resto del mundo, mejora tu tiempo y mantén tu racha.",
+      "hexsweep.features.f4": "Ayudas opcionales: desactiva una mina una vez por partida para seguir jugando o usa el radar seguro para revelar una casilla deducible.",
+      "hexsweep.features.f5": "Juega sin conexión cuando quieras, con sonido nítido, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games."
     }
   };
 
@@ -194,6 +238,15 @@
     });
     each("[data-i18n-content]", function (element) {
       element.setAttribute("content", translate(element.getAttribute("data-i18n-content"), lang));
+    });
+    each("[data-i18n-alt]", function (element) {
+      element.setAttribute("alt", translate(element.getAttribute("data-i18n-alt"), lang));
+    });
+    each("[data-i18n-src-en][data-i18n-src-es]", function (element) {
+      var nextSrc = element.getAttribute("data-i18n-src-" + lang) || element.getAttribute("data-i18n-src-en");
+      if (nextSrc && element.getAttribute("src") !== nextSrc) {
+        element.setAttribute("src", nextSrc);
+      }
     });
 
     var page = document.body.getAttribute("data-page") || "index";

@@ -345,6 +345,74 @@ a:hover {
   color: var(--ink);
 }
 
+/* Game landing pages ------------------------------------------------- */
+
+.game-hero {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.game-hero-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  box-shadow: var(--shadow-card);
+  background: var(--surface-card);
+  flex-shrink: 0;
+}
+
+.game-hero-meta {
+  min-width: 0;
+}
+
+.game-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.game-cta-row .btn {
+  margin-top: 0;
+}
+
+.btn-secondary {
+  background: var(--surface-card);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+.screenshots-strip {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(190px, 1fr);
+  gap: 16px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scroll-snap-type: x mandatory;
+}
+
+.screenshot-card {
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.screenshot-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-card);
+}
+
+.prose h3 {
+  font-size: 1.05rem;
+  margin-top: 22px;
+  margin-bottom: 10px;
+}
+
 /* Footer ------------------------------------------------------------- */
 
 .site-footer {
@@ -394,6 +462,11 @@ a:hover {
 
   .hero {
     padding: 36px 0 28px;
+  }
+
+  .game-hero {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .section,
