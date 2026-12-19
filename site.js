@@ -18,6 +18,8 @@
       "meta.terms.description": "Terms of use for Android games published by Coria Games.",
       "meta.hexsweep.title": "HexSweep: Hex Minesweeper — Coria Games",
       "meta.hexsweep.description": "No-guess Minesweeper with Hex, Classic Square, and Daily Speedruns.",
+      "meta.vialsort.title": "VialSort: Alchemy Liquid Sort — Coria Games",
+      "meta.vialsort.description": "Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -93,7 +95,28 @@
       "hexsweep.features.f2": "Two grid modes: Hexagonal (6 neighbors) and Classic Square (8 neighbors) in one clean experience.",
       "hexsweep.features.f3": "Daily Speedrun: play the same daily board as everyone else, race the clock, and build your streak.",
       "hexsweep.features.f4": "Helpful rescues: defuse a mine once per board to keep your run alive, or use Safe Radar to highlight a guaranteed safe cell.",
-      "hexsweep.features.f5": "Play offline anytime with crisp audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves."
+      "hexsweep.features.f5": "Play offline anytime with crisp audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves.",
+
+      "vialsort.status": "Closed Testing on Google Play",
+      "vialsort.title": "VialSort: Alchemy Liquid Sort",
+      "vialsort.shortDescription": "Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.",
+      "vialsort.cta.play": "View on Google Play",
+      "vialsort.screenshots.heading": "Screenshots",
+      "vialsort.screenshots.s1Alt": "VialSort core board with glowing alchemical elixirs ready to pour and cork",
+      "vialsort.screenshots.s2Alt": "VialSort puzzle featuring hidden mystery layers and 1-unit mini buffer vials",
+      "vialsort.screenshots.s3Alt": "VialSort victory sheet showing corked vials and a Gold Par seal",
+      "vialsort.screenshots.s4Alt": "VialSort Daily Alchemy board with shared daily seed and streak tracking",
+      "vialsort.screenshots.s5Alt": "VialSort board with colorblind-friendly alchemical element symbols enabled",
+      "vialsort.about.heading": "About VialSort",
+      "vialsort.about.p1": "Pour, separate, and cork glowing elixirs in VialSort, a tactile liquid sorting puzzle crafted for calm, focused play.",
+      "vialsort.about.p2": "Every board is guaranteed winnable with clean rules and no guesswork. Plan your pours, beat the target par count to earn Gold Par seals, and unlock new twists as your alchemy campaign progresses.",
+      "vialsort.features.heading": "Features",
+      "vialsort.features.f1": "Pure liquid sorting: Pour matching top layers into empty space or matching colors until every vial is sealed with a cork.",
+      "vialsort.features.f2": "Alchemy Campaign: Progress through handcrafted difficulty tiers featuring mini two-layer vials and hidden mystery layers.",
+      "vialsort.features.f3": "Daily Alchemy: Play the same daily board as everyone else, protect your streak, and climb the daily leaderboard.",
+      "vialsort.features.f4": "Gold Par mastery: Solve boards within the par pour target to earn Gold Par seals.",
+      "vialsort.features.f5": "Colorblind-friendly symbols: Toggle distinct alchemical element symbols inside every liquid band at any time.",
+      "vialsort.features.f6": "Play offline anytime with crisp glass audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves."
     },
 
     es: {
@@ -105,6 +128,8 @@
       "meta.terms.description": "Condiciones de uso de los juegos para Android publicados por Coria Games.",
       "meta.hexsweep.title": "HexSweep: Buscaminas hexagonal — Coria Games",
       "meta.hexsweep.description": "Buscaminas sin azar con tableros hexagonal y clásico y reto diario.",
+      "meta.vialsort.title": "VialSort: Ordena líquidos — Coria Games",
+      "meta.vialsort.description": "Ordena líquidos brillantes en tubos puros. Puzles justos y reto diario.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -180,7 +205,28 @@
       "hexsweep.features.f2": "Dos modos de cuadrícula: hexagonal (6 vecinos) y cuadrada clásica (8 vecinos) en una experiencia limpia.",
       "hexsweep.features.f3": "Reto diario: juega el mismo tablero que el resto del mundo, mejora tu tiempo y mantén tu racha.",
       "hexsweep.features.f4": "Ayudas opcionales: desactiva una mina una vez por partida para seguir jugando o usa el radar seguro para revelar una casilla deducible.",
-      "hexsweep.features.f5": "Juega sin conexión cuando quieras, con sonido nítido, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games."
+      "hexsweep.features.f5": "Juega sin conexión cuando quieras, con sonido nítido, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games.",
+
+      "vialsort.status": "Prueba cerrada en Google Play",
+      "vialsort.title": "VialSort: Ordena líquidos",
+      "vialsort.shortDescription": "Ordena líquidos brillantes en tubos puros. Puzles justos y reto diario.",
+      "vialsort.cta.play": "Ver en Google Play",
+      "vialsort.screenshots.heading": "Capturas de pantalla",
+      "vialsort.screenshots.s1Alt": "Tablero principal de VialSort con elixires brillantes listos para verter y sellar",
+      "vialsort.screenshots.s2Alt": "Puzle de VialSort con capas ocultas misteriosas y mini tubos de reserva",
+      "vialsort.screenshots.s3Alt": "Panel de victoria de VialSort con tubos sellados y un sello par dorado",
+      "vialsort.screenshots.s4Alt": "Tablero de Alquimia diaria de VialSort con semilla compartida y racha",
+      "vialsort.screenshots.s5Alt": "Tablero de VialSort con símbolos alquímicos para daltonismo activados",
+      "vialsort.about.heading": "Sobre VialSort",
+      "vialsort.about.p1": "Vierte, separa y sella elixires brillantes en VialSort, un juego de ordenación líquida táctil pensado para partidas tranquilas y precisas.",
+      "vialsort.about.p2": "Cada tablero tiene solución garantizada, con reglas claras y 100 % deducible. Planifica tus vertidos, supera el objetivo par para conseguir sellos par dorado y descubre nuevas mecánicas a medida que avanzas en la campaña alquímica.",
+      "vialsort.features.heading": "Características",
+      "vialsort.features.f1": "Ordenación pura de líquidos: vierte capas superiores del mismo color en tubos vacíos o sobre colores iguales hasta sellar cada tubo con su corcho.",
+      "vialsort.features.f2": "Campaña alquímica: avanza por niveles progresivos con mini tubos de dos capas y franjas ocultas misteriosas.",
+      "vialsort.features.f3": "Alquimia diaria: juega el mismo tablero diario que el resto del mundo, mantén tu racha y compite en el marcador diario.",
+      "vialsort.features.f4": "Maestría par dorado: resuelve cada tablero dentro del número objetivo de vertidos para ganar sellos par dorado.",
+      "vialsort.features.f5": "Símbolos para daltonismo: activa en cualquier momento símbolos alquímicos únicos en cada franja de líquido.",
+      "vialsort.features.f6": "Juega sin conexión cuando quieras, con sonido de cristal, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games."
     }
   };
 

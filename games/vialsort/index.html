@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("coriagames_theme") || "system";
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var dark = theme === "dark" || (theme === "system" && prefersDark);
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+        var lang = localStorage.getItem("coriagames_lang") || ((navigator.language || "en").toLowerCase().indexOf("es") === 0 ? "es" : "en");
+        document.documentElement.lang = lang;
+      } catch (error) {}
+    })();
+  </script>
+  <title>VialSort: Alchemy Liquid Sort — Coria Games</title>
+  <meta name="description" content="Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play." data-i18n-content="meta.vialsort.description">
+  <meta property="og:title" content="VialSort: Alchemy Liquid Sort — Coria Games">
+  <meta property="og:description" content="Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coriagames.eu/games/vialsort">
+  <meta property="og:image" content="https://coriagames.eu/games/vialsort/icon.png">
+  <link rel="canonical" href="https://coriagames.eu/games/vialsort">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/site.js" defer></script>
+</head>
+<body data-page="vialsort">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="/">Coria<span>Games</span></a>
+      <nav class="site-nav">
+        <a href="/#games" data-i18n="nav.games">Games</a>
+        <a href="/privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="/terms" data-i18n="nav.terms">Terms</a>
+      </nav>
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Select language" data-i18n-aria-label="controls.language">
+          <button type="button" class="lang-btn" data-lang-option="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-option="es" aria-pressed="false">ES</button>
+        </div>
+        <div class="theme-switch" role="group" aria-label="Colour theme" data-i18n-aria-label="controls.theme">
+          <button type="button" class="theme-btn" data-theme-option="system" aria-pressed="true" aria-label="System theme" title="System theme" data-i18n-aria-label="theme.system" data-i18n-title="theme.system">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <path d="M8 20h8M12 16v4"></path>
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="light" aria-pressed="false" aria-label="Light theme" title="Light theme" data-i18n-aria-label="theme.light" data-i18n-title="theme.light">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"></path>
+            </svg>
+          </button>
+          <button type="button" class="theme-btn" data-theme-option="dark" aria-pressed="false" aria-label="Dark theme" title="Dark theme" data-i18n-aria-label="theme.dark" data-i18n-title="theme.dark">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+              <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero game-hero">
+        <img class="game-hero-icon" src="/games/vialsort/icon.png" width="96" height="96" alt="VialSort">
+        <div class="game-hero-meta">
+          <span class="pill" data-i18n="vialsort.status">Closed Testing on Google Play</span>
+          <h1 data-i18n="vialsort.title">VialSort: Alchemy Liquid Sort</h1>
+          <p data-i18n="vialsort.shortDescription">Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.</p>
+          <div class="game-cta-row">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=eu.coriagames.vialsort" target="_blank" rel="noopener" data-i18n="vialsort.cta.play">View on Google Play</a>
+            <a class="btn btn-secondary" href="/privacy" data-i18n="footer.privacy">Privacy Policy</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 data-i18n="vialsort.screenshots.heading">Screenshots</h2>
+        <div class="screenshots-strip">
+          <figure class="screenshot-card">
+            <img
+              src="/games/vialsort/screenshots/en-US/01-core-board.jpg"
+              data-i18n-src-en="/games/vialsort/screenshots/en-US/01-core-board.jpg"
+              data-i18n-src-es="/games/vialsort/screenshots/es-ES/01-core-board.jpg"
+              data-i18n-alt="vialsort.screenshots.s1Alt"
+              alt="VialSort core board with glowing alchemical elixirs ready to pour and cork"
+              width="1080"
+              height="1920"
+              loading="lazy">
+          </figure>
+          <figure class="screenshot-card">
+            <img
+              src="/games/vialsort/screenshots/en-US/02-mystery-layers.jpg"
+              data-i18n-src-en="/games/vialsort/screenshots/en-US/02-mystery-layers.jpg"
+              data-i18n-src-es="/games/vialsort/screenshots/es-ES/02-mystery-layers.jpg"
+              data-i18n-alt="vialsort.screenshots.s2Alt"
+              alt="VialSort puzzle featuring hidden mystery layers and 1-unit mini buffer vials"
+              width="1080"
+              height="1920"
+              loading="lazy">
+          </figure>
+          <figure class="screenshot-card">
+            <img
+              src="/games/vialsort/screenshots/en-US/03-corked-gold-par.jpg"
+              data-i18n-src-en="/games/vialsort/screenshots/en-US/03-corked-gold-par.jpg"
+              data-i18n-src-es="/games/vialsort/screenshots/es-ES/03-corked-gold-par.jpg"
+              data-i18n-alt="vialsort.screenshots.s3Alt"
+              alt="VialSort victory sheet showing corked vials and a Gold Par seal"
+              width="1080"
+              height="1920"
+              loading="lazy">
+          </figure>
+          <figure class="screenshot-card">
+            <img
+              src="/games/vialsort/screenshots/en-US/04-daily-mode.jpg"
+              data-i18n-src-en="/games/vialsort/screenshots/en-US/04-daily-mode.jpg"
+              data-i18n-src-es="/games/vialsort/screenshots/es-ES/04-daily-mode.jpg"
+              data-i18n-alt="vialsort.screenshots.s4Alt"
+              alt="VialSort Daily Alchemy board with shared daily seed and streak tracking"
+              width="1080"
+              height="1920"
+              loading="lazy">
+          </figure>
+          <figure class="screenshot-card">
+            <img
+              src="/games/vialsort/screenshots/en-US/05-colorblind-symbols.jpg"
+              data-i18n-src-en="/games/vialsort/screenshots/en-US/05-colorblind-symbols.jpg"
+              data-i18n-src-es="/games/vialsort/screenshots/es-ES/05-colorblind-symbols.jpg"
+              data-i18n-alt="vialsort.screenshots.s5Alt"
+              alt="VialSort board with colorblind-friendly alchemical element symbols enabled"
+              width="1080"
+              height="1920"
+              loading="lazy">
+          </figure>
+        </div>
+      </section>
+
+      <article class="prose">
+        <h2 data-i18n="vialsort.about.heading">About VialSort</h2>
+        <p data-i18n="vialsort.about.p1">Pour, separate, and cork glowing elixirs in VialSort, a tactile liquid sorting puzzle crafted for calm, focused play.</p>
+        <p data-i18n="vialsort.about.p2">Every board is guaranteed winnable with clean rules and no guesswork. Plan your pours, beat the target par count to earn Gold Par seals, and unlock new twists as your alchemy campaign progresses.</p>
+        <h3 data-i18n="vialsort.features.heading">Features</h3>
+        <ul>
+          <li data-i18n="vialsort.features.f1">Pure liquid sorting: Pour matching top layers into empty space or matching colors until every vial is sealed with a cork.</li>
+          <li data-i18n="vialsort.features.f2">Alchemy Campaign: Progress through handcrafted difficulty tiers featuring mini two-layer vials and hidden mystery layers.</li>
+          <li data-i18n="vialsort.features.f3">Daily Alchemy: Play the same daily board as everyone else, protect your streak, and climb the daily leaderboard.</li>
+          <li data-i18n="vialsort.features.f4">Gold Par mastery: Solve boards within the par pour target to earn Gold Par seals.</li>
+          <li data-i18n="vialsort.features.f5">Colorblind-friendly symbols: Toggle distinct alchemical element symbols inside every liquid band at any time.</li>
+          <li data-i18n="vialsort.features.f6">Play offline anytime with crisp glass audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves.</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-info">
+        <span>&copy; <span data-current-year>2026</span> Coria Games</span>
+        <p class="operator" data-i18n="footer.operator">Coria Games is an independent game label operated by Andrés Pedraza Míguez.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="/terms" data-i18n="footer.terms">Terms of Use</a>
+        <a href="mailto:hello@coriagames.eu">hello@coriagames.eu</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
