@@ -20,6 +20,8 @@
       "meta.hexsweep.description": "No-guess Minesweeper with Hex, Classic Square, and Daily Speedruns.",
       "meta.vialsort.title": "VialSort: Alchemy Liquid Sort — Coria Games",
       "meta.vialsort.description": "Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.",
+      "meta.snapgrid.title": "SnapGrid: 8x8 Block Puzzle — Coria Games",
+      "meta.snapgrid.description": "Offline 8x8 block puzzle with Rotate Tokens, Fever Zones, and Daily Boards.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -116,7 +118,28 @@
       "vialsort.features.f3": "Daily Alchemy: Play the same daily board as everyone else, protect your streak, and climb the daily leaderboard.",
       "vialsort.features.f4": "Gold Par mastery: Solve boards within the par pour target to earn Gold Par seals.",
       "vialsort.features.f5": "Colorblind-friendly symbols: Toggle distinct alchemical element symbols inside every liquid band at any time.",
-      "vialsort.features.f6": "Play offline anytime with crisp glass audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves."
+      "vialsort.features.f6": "Play offline anytime with crisp glass audio, tactile haptics, an optional ad-free upgrade, and Google Play Games leaderboards, achievements, and cloud saves.",
+
+      "snapgrid.status": "Closed Testing on Google Play",
+      "snapgrid.title": "SnapGrid: 8x8 Block Puzzle",
+      "snapgrid.shortDescription": "Offline 8x8 block puzzle with Rotate Tokens, Fever Zones, and Daily Boards.",
+      "snapgrid.cta.play": "View on Google Play",
+      "snapgrid.screenshots.heading": "Screenshots",
+      "snapgrid.screenshots.s1Alt": "SnapGrid 8x8 warm-stone board mid-drag with a floating snap preview above the player's finger",
+      "snapgrid.screenshots.s2Alt": "SnapGrid board showing earned Rotate Tokens charged by clearing two or more lines at once",
+      "snapgrid.screenshots.s3Alt": "SnapGrid golden 2x2 Fever Zone doubling points on consecutive multi-line clears",
+      "snapgrid.screenshots.s4Alt": "SnapGrid Daily Board with a shared daily seed, personal best tracking, and streak strip",
+      "snapgrid.screenshots.s5Alt": "SnapGrid clean light-mode offline interface with optional ad-free play",
+      "snapgrid.about.heading": "About SnapGrid",
+      "snapgrid.about.p1": "SnapGrid is a calm, tactile 8x8 block puzzle designed for thoughtful runs and satisfying line clears. Drag gemstone shapes onto the recessed warm-stone board, line up multi-line combos, and play anywhere offline.",
+      "snapgrid.about.p2": "Built around crisp, fair rules and zero clutter, SnapGrid gives you real tactical control with Rotate Tokens earned through combos and a shifting golden 2x2 Fever Zone.",
+      "snapgrid.features.heading": "Features",
+      "snapgrid.features.f1": "Tactile 8x8 placement: drag pieces smoothly with a floating snap preview above your thumb so every drop lands accurately.",
+      "snapgrid.features.f2": "Earned Rotate Tokens: clear two or more lines at once to charge a Rotate Token and spin any tray piece 90 degrees.",
+      "snapgrid.features.f3": "Golden 2x2 Fever Zone: clear lines through the shifting golden quadrant to trigger the Fever multiplier on consecutive clears.",
+      "snapgrid.features.f4": "Daily Board: play the same seeded board as everyone else each day, chase your personal best, and keep your streak alive.",
+      "snapgrid.features.f5": "Google Play Games: compete on two leaderboards (Endless High Score and Daily Board Score) and unlock 12 unique achievements.",
+      "snapgrid.features.f6": "Play offline anytime with warm light-mode visuals, subtle wooden snap audio, gentle haptics, reduced-motion support, and an optional ad-free upgrade."
     },
 
     es: {
@@ -130,6 +153,8 @@
       "meta.hexsweep.description": "Buscaminas sin azar con tableros hexagonal y clásico y reto diario.",
       "meta.vialsort.title": "VialSort: Ordena líquidos — Coria Games",
       "meta.vialsort.description": "Ordena líquidos brillantes en tubos puros. Puzles justos y reto diario.",
+      "meta.snapgrid.title": "SnapGrid: Bloques 8x8 — Coria Games",
+      "meta.snapgrid.description": "Juego de bloques 8x8 sin conexión con giros, zona dorada y reto diario.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -226,7 +251,28 @@
       "vialsort.features.f3": "Alquimia diaria: juega el mismo tablero diario que el resto del mundo, mantén tu racha y compite en el marcador diario.",
       "vialsort.features.f4": "Maestría par dorado: resuelve cada tablero dentro del número objetivo de vertidos para ganar sellos par dorado.",
       "vialsort.features.f5": "Símbolos para daltonismo: activa en cualquier momento símbolos alquímicos únicos en cada franja de líquido.",
-      "vialsort.features.f6": "Juega sin conexión cuando quieras, con sonido de cristal, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games."
+      "vialsort.features.f6": "Juega sin conexión cuando quieras, con sonido de cristal, respuesta táctil, opción sin anuncios y marcadores, logros y guardado en la nube de Google Play Games.",
+
+      "snapgrid.status": "Prueba cerrada en Google Play",
+      "snapgrid.title": "SnapGrid: Bloques 8x8",
+      "snapgrid.shortDescription": "Juego de bloques 8x8 sin conexión con giros, zona dorada y reto diario.",
+      "snapgrid.cta.play": "Ver en Google Play",
+      "snapgrid.screenshots.heading": "Capturas de pantalla",
+      "snapgrid.screenshots.s1Alt": "Tablero 8x8 de SnapGrid de piedra clara con vista previa flotante al arrastrar una pieza",
+      "snapgrid.screenshots.s2Alt": "Tablero de SnapGrid con fichas de giro ganadas al completar dos o más líneas a la vez",
+      "snapgrid.screenshots.s3Alt": "Zona dorada 2x2 de SnapGrid duplicando la puntuación en combos consecutivos",
+      "snapgrid.screenshots.s4Alt": "Tablero diario de SnapGrid con semilla compartida, récord personal y racha diaria",
+      "snapgrid.screenshots.s5Alt": "Interfaz limpia y clara de SnapGrid sin conexión con opción sin anuncios",
+      "snapgrid.about.heading": "Sobre SnapGrid",
+      "snapgrid.about.p1": "SnapGrid es un juego de bloques en tablero 8x8, cálido y táctil, pensado para partidas tranquilas y combos muy satisfactorios. Arrastra las piezas sobre la piedra clara, completa varias líneas a la vez y juega sin conexión en cualquier momento.",
+      "snapgrid.about.p2": "Con reglas claras y sin distracciones, SnapGrid añade control táctico real con fichas de giro ganadas con combos y una zona dorada 2x2 móvil.",
+      "snapgrid.features.heading": "Características",
+      "snapgrid.features.f1": "Tablero 8x8 táctil: arrastra cada pieza con una vista previa flotante por encima del dedo para colocarla con precisión.",
+      "snapgrid.features.f2": "Fichas de giro ganadas con combos: completa dos o más líneas a la vez para ganar una ficha y girar cualquier pieza 90 grados.",
+      "snapgrid.features.f3": "Zona dorada 2x2: completa líneas que crucen el cuadrante dorado móvil para activar el multiplicador dorado en jugadas seguidas.",
+      "snapgrid.features.f4": "Tablero diario compartido: disfruta cada día del mismo tablero que todo el mundo, supera tu récord personal y mantén tu racha.",
+      "snapgrid.features.f5": "Google Play Games: compite en dos marcadores (Mejor puntuación y Reto diario) y desbloquea 12 logros únicos.",
+      "snapgrid.features.f6": "Juega sin conexión cuando quieras, con diseño cálido en modo claro, sonido nítido de encaje, vibración suave, movimiento reducido y opción sin anuncios."
     }
   };
 
