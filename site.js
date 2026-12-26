@@ -22,6 +22,8 @@
       "meta.vialsort.description": "Sort glowing alchemical liquids. Fair puzzles, mini vials, and daily play.",
       "meta.snapgrid.title": "SnapGrid: 8x8 Block Puzzle — Coria Games",
       "meta.snapgrid.description": "Offline 8x8 block puzzle with Rotate Tokens, Fever Zones, and Daily Boards.",
+      "meta.crowngrid.title": "Crown Grid: Queens Logic — Coria Games",
+      "meta.crowngrid.description": "Unlimited offline Queens logic puzzle with Auto-X, logic hints, and Daily 8×8.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -139,7 +141,28 @@
       "snapgrid.features.f3": "Golden 2x2 Fever Zone: clear lines through the shifting golden quadrant to trigger the Fever multiplier on consecutive clears.",
       "snapgrid.features.f4": "Daily Board: play the same seeded board as everyone else each day, chase your personal best, and keep your streak alive.",
       "snapgrid.features.f5": "Google Play Games: compete on two leaderboards (Endless High Score and Daily Board Score) and unlock 12 unique achievements.",
-      "snapgrid.features.f6": "Play offline anytime with warm light-mode visuals, subtle wooden snap audio, gentle haptics, reduced-motion support, and an optional ad-free upgrade."
+      "snapgrid.features.f6": "Play offline anytime with warm light-mode visuals, subtle wooden snap audio, gentle haptics, reduced-motion support, and an optional ad-free upgrade.",
+
+      "crowngrid.status": "Closed Testing on Google Play",
+      "crowngrid.title": "Crown Grid: Queens Logic",
+      "crowngrid.shortDescription": "Unlimited offline Queens logic puzzle with Auto-X, logic hints, and Daily 8×8.",
+      "crowngrid.cta.play": "View on Google Play",
+      "crowngrid.screenshots.heading": "Screenshots",
+      "crowngrid.screenshots.s1Alt": "Crown Grid 8×8 pastel region board mid-solve with placed crowns and X marks",
+      "crowngrid.screenshots.s2Alt": "Crown Grid unlimited offline board sizes from 6×6 to 9×9",
+      "crowngrid.screenshots.s3Alt": "Crown Grid Logic Region Hint highlighting the constrained region and explaining the next move",
+      "crowngrid.screenshots.s4Alt": "Crown Grid Daily 8×8 Crown board with shared seed, timer, and streak tracking",
+      "crowngrid.screenshots.s5Alt": "Crown Grid drag-to-mark X controls and optional Auto-X toggle",
+      "crowngrid.about.heading": "About Crown Grid",
+      "crowngrid.about.p1": "Crown Grid is an unlimited offline Queens logic puzzle crafted for pure deduction and calm focus. Every board guarantees one unique solution with zero guessing required.",
+      "crowngrid.about.p2": "Place exactly one crown in every row, every column, and every colored region with no crowns touching, not even diagonally. Play completely offline with no energy meters or daily paywalls.",
+      "crowngrid.features.heading": "Features",
+      "crowngrid.features.f1": "Unlimited 6×6 to 9×9 boards: practice quickly on 6×6 or challenge your mind on dense 9×9 grids with guaranteed unique solutions.",
+      "crowngrid.features.f2": "Smart drag-to-mark X and Auto-X: sweep across cells to place X marks effortlessly, or toggle Auto-X to eliminate blocked squares around every crown automatically.",
+      "crowngrid.features.f3": "Logic Region Hints and Check Mistakes: highlight the exact constrained row, column, or region behind the next deduction and spot misplaced crowns without spoiling the board.",
+      "crowngrid.features.f4": "Daily 8×8 Crown: take on the same daily puzzle as everyone else, race the clock, build your streak, and share spoiler-free results.",
+      "crowngrid.features.f5": "Google Play Games: compete across 4 leaderboards and unlock 12 achievements.",
+      "crowngrid.features.f6": "Editorial daylight visuals: warm ivory canvas, tactile pastel tiles, optional colorblind region emblems, gentle haptics, and an optional ad-free upgrade."
     },
 
     es: {
@@ -155,6 +178,8 @@
       "meta.vialsort.description": "Ordena líquidos brillantes en tubos puros. Puzles justos y reto diario.",
       "meta.snapgrid.title": "SnapGrid: Bloques 8x8 — Coria Games",
       "meta.snapgrid.description": "Juego de bloques 8x8 sin conexión con giros, zona dorada y reto diario.",
+      "meta.crowngrid.title": "Crown Grid: Reinas y lógica — Coria Games",
+      "meta.crowngrid.description": "Puzle de reinas y coronas sin conexión con Auto-X, pistas y reto diario 8×8.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -272,7 +297,28 @@
       "snapgrid.features.f3": "Zona dorada 2x2: completa líneas que crucen el cuadrante dorado móvil para activar el multiplicador dorado en jugadas seguidas.",
       "snapgrid.features.f4": "Tablero diario compartido: disfruta cada día del mismo tablero que todo el mundo, supera tu récord personal y mantén tu racha.",
       "snapgrid.features.f5": "Google Play Games: compite en dos marcadores (Mejor puntuación y Reto diario) y desbloquea 12 logros únicos.",
-      "snapgrid.features.f6": "Juega sin conexión cuando quieras, con diseño cálido en modo claro, sonido nítido de encaje, vibración suave, movimiento reducido y opción sin anuncios."
+      "snapgrid.features.f6": "Juega sin conexión cuando quieras, con diseño cálido en modo claro, sonido nítido de encaje, vibración suave, movimiento reducido y opción sin anuncios.",
+
+      "crowngrid.status": "Prueba cerrada en Google Play",
+      "crowngrid.title": "Crown Grid: Reinas y lógica",
+      "crowngrid.shortDescription": "Puzle de reinas y coronas sin conexión con Auto-X, pistas y reto diario 8×8.",
+      "crowngrid.cta.play": "Ver en Google Play",
+      "crowngrid.screenshots.heading": "Capturas de pantalla",
+      "crowngrid.screenshots.s1Alt": "Tablero 8×8 de Crown Grid con regiones pastel, coronas colocadas y marcas X",
+      "crowngrid.screenshots.s2Alt": "Tableros ilimitados de Crown Grid sin conexión de 6×6 a 9×9",
+      "crowngrid.screenshots.s3Alt": "Pista lógica de región en Crown Grid resaltando la zona clave del siguiente movimiento",
+      "crowngrid.screenshots.s4Alt": "Corona diaria 8×8 de Crown Grid con semilla compartida, cronómetro y racha",
+      "crowngrid.screenshots.s5Alt": "Controles para arrastrar y marcar X y opción Auto-X en Crown Grid",
+      "crowngrid.about.heading": "Sobre Crown Grid",
+      "crowngrid.about.p1": "Crown Grid es un juego de reinas y lógica ilimitado y sin conexión diseñado para disfrutar de deducción pura y concentración serena. Cada tablero garantiza una única solución, con 100 % lógica y sin azar.",
+      "crowngrid.about.p2": "Coloca exactamente una corona en cada fila, cada columna y cada región de color sin que se toquen, ni siquiera en diagonal. Juega sin conexión, sin barras de energía y sin muros de pago diarios.",
+      "crowngrid.features.heading": "Características",
+      "crowngrid.features.f1": "Tableros ilimitados de 6×6 a 9×9: empieza con partidas rápidas en 6×6 o pon a prueba tu mente en exigentes cuadrículas de 9×9 con solución única garantizada.",
+      "crowngrid.features.f2": "Arrastra para marcar X y Auto-X: desliza sobre las casillas para colocar marcas X sin esfuerzo o activa Auto-X para descartar automáticamente las casillas bloqueadas alrededor de cada corona.",
+      "crowngrid.features.f3": "Pistas lógicas de región y revisar errores: resalta la fila, columna o región clave de la siguiente deducción y detecta coronas mal colocadas sin destripar la solución.",
+      "crowngrid.features.f4": "Corona diaria 8×8: enfréntate al mismo reto diario que todo el mundo, mejora tu tiempo, mantén tu racha y comparte tus resultados sin destripes.",
+      "crowngrid.features.f5": "Google Play Games: compite en 4 marcadores y desbloquea 12 logros.",
+      "crowngrid.features.f6": "Estética editorial cálida: fondo marfil suave, casillas táctiles en tonos pastel, emblemas geométricos opcionales por región, respuesta táctil delicada y compra opcional sin anuncios."
     }
   };
 
