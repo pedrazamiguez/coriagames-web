@@ -24,6 +24,8 @@
       "meta.snapgrid.description": "Offline 8x8 block puzzle with Rotate Tokens, Fever Zones, and Daily Boards.",
       "meta.crowngrid.title": "Crown Grid: Queens Logic — Coria Games",
       "meta.crowngrid.description": "Unlimited offline Queens logic puzzle with Auto-X, logic hints, and Daily 8×8.",
+      "meta.atlasclue.title": "AtlasClue: World Country Quiz — Coria Games",
+      "meta.atlasclue.description": "Offline flag quiz and country deduction with currencies, borders, and trivia.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -162,7 +164,28 @@
       "crowngrid.features.f3": "Logic Region Hints and Check Mistakes: highlight the exact constrained row, column, or region behind the next deduction and spot misplaced crowns without spoiling the board.",
       "crowngrid.features.f4": "Daily 8×8 Crown: take on the same daily puzzle as everyone else, race the clock, build your streak, and share spoiler-free results.",
       "crowngrid.features.f5": "Google Play Games: compete across 4 leaderboards and unlock 12 achievements.",
-      "crowngrid.features.f6": "Editorial daylight visuals: warm ivory canvas, tactile pastel tiles, optional colorblind region emblems, gentle haptics, and an optional ad-free upgrade."
+      "crowngrid.features.f6": "Editorial daylight visuals: warm ivory canvas, tactile pastel tiles, optional colorblind region emblems, gentle haptics, and an optional ad-free upgrade.",
+
+      "atlasclue.status": "Closed Testing on Google Play",
+      "atlasclue.title": "AtlasClue: World Country Quiz",
+      "atlasclue.shortDescription": "Offline flag quiz and country deduction with currencies, borders, and trivia.",
+      "atlasclue.cta.play": "View on Google Play",
+      "atlasclue.screenshots.heading": "Screenshots",
+      "atlasclue.screenshots.s1Alt": "AtlasClue Mystery Dossier board showing a partially revealed flag, compass bearing, and distance",
+      "atlasclue.screenshots.s2Alt": "AtlasClue 60-second World Trivia Blitz round covering flags, currencies, capitals, and borders",
+      "atlasclue.screenshots.s3Alt": "AtlasClue guess feedback showing shared region, currency, language, and border clue badges",
+      "atlasclue.screenshots.s4Alt": "AtlasClue Daily Mystery streak tracker and World Passport collection across 194 countries",
+      "atlasclue.screenshots.s5Alt": "AtlasClue offline bilingual interface in English and Spanish with daylight atlas visuals",
+      "atlasclue.about.heading": "About AtlasClue",
+      "atlasclue.about.p1": "AtlasClue is an offline flag quiz and country deduction game combining dossier logic with rapid-fire world geography trivia. Deduce any of 194 sovereign countries with zero internet connection required.",
+      "atlasclue.about.p2": "Uncover flag panels, read compass bearings and distance clues, and compare shared regions, currencies, languages, and borders—or race the clock in 60-second mixed trivia rounds.",
+      "atlasclue.features.heading": "Features",
+      "atlasclue.features.f1": "Mystery Dossier (Daily and Endless): identify the hidden country in 6 guesses using instant accent-insensitive search, flag reveals, compass bearings, distance, and shared attribute badges.",
+      "atlasclue.features.f2": "60s World Trivia Blitz: race through 4-choice rounds on flags, currencies, capitals, shared borders, and landlocked nations with smart same-region choices and streak multipliers.",
+      "atlasclue.features.f3": "Daily Mystery Country: solve the same daily country as everyone else, race your fastest solve time, track your 7-day streak, and share spoiler-free results.",
+      "atlasclue.features.f4": "World Passport Collection: stamp every solved country out of 194 sovereign states, browse crisp flags by continent, and review your guess distribution.",
+      "atlasclue.features.f5": "Google Play Games: compete across 4 leaderboards, unlock 12 achievements, and sync your World Passport progress across devices.",
+      "atlasclue.features.f6": "100% offline and bilingual: daylight maritime atlas visuals, tactile haptics, English and Spanish support, open-source credits for mledoze/countries and lipis/flag-icons, and an optional ad-free upgrade."
     },
 
     es: {
@@ -180,6 +203,8 @@
       "meta.snapgrid.description": "Juego de bloques 8x8 sin conexión con giros, zona dorada y reto diario.",
       "meta.crowngrid.title": "Crown Grid: Reinas y lógica — Coria Games",
       "meta.crowngrid.description": "Puzle de reinas y coronas sin conexión con Auto-X, pistas y reto diario 8×8.",
+      "meta.atlasclue.title": "AtlasClue: Países y banderas — Coria Games",
+      "meta.atlasclue.description": "Adivina el país sin internet con banderas, monedas, fronteras y trivia mundial.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -318,7 +343,28 @@
       "crowngrid.features.f3": "Pistas lógicas de región y revisar errores: resalta la fila, columna o región clave de la siguiente deducción y detecta coronas mal colocadas sin destripar la solución.",
       "crowngrid.features.f4": "Corona diaria 8×8: enfréntate al mismo reto diario que todo el mundo, mejora tu tiempo, mantén tu racha y comparte tus resultados sin destripes.",
       "crowngrid.features.f5": "Google Play Games: compite en 4 marcadores y desbloquea 12 logros.",
-      "crowngrid.features.f6": "Estética editorial cálida: fondo marfil suave, casillas táctiles en tonos pastel, emblemas geométricos opcionales por región, respuesta táctil delicada y compra opcional sin anuncios."
+      "crowngrid.features.f6": "Estética editorial cálida: fondo marfil suave, casillas táctiles en tonos pastel, emblemas geométricos opcionales por región, respuesta táctil delicada y compra opcional sin anuncios.",
+
+      "atlasclue.status": "Prueba cerrada en Google Play",
+      "atlasclue.title": "AtlasClue: Países y banderas",
+      "atlasclue.shortDescription": "Adivina el país sin internet con banderas, monedas, fronteras y trivia mundial.",
+      "atlasclue.cta.play": "Ver en Google Play",
+      "atlasclue.screenshots.heading": "Capturas de pantalla",
+      "atlasclue.screenshots.s1Alt": "Tablero del Expediente misterioso de AtlasClue con bandera parcial, rumbo de brújula y distancia",
+      "atlasclue.screenshots.s2Alt": "Ronda de Trivia mundial de 60 segundos en AtlasClue sobre banderas, monedas, capitales y fronteras",
+      "atlasclue.screenshots.s3Alt": "Pistas por intento en AtlasClue con rasgos compartidos de región, moneda, idioma y fronteras",
+      "atlasclue.screenshots.s4Alt": "Racha del Misterio diario y Pasaporte mundial de AtlasClue con 194 países",
+      "atlasclue.screenshots.s5Alt": "Interfaz bilingüe sin conexión de AtlasClue en español e inglés con estilo de atlas marítimo",
+      "atlasclue.about.heading": "Sobre AtlasClue",
+      "atlasclue.about.p1": "AtlasClue es un juego de banderas sin internet para adivinar el país combinando deducción geográfica con partidas rápidas de trivia de geografía mundial. Descubre cualquiera de los 194 países soberanos sin necesitar conexión.",
+      "atlasclue.about.p2": "Descubre paneles de bandera, sigue el rumbo y la distancia de la brújula y compara región, moneda, idioma y fronteras, o compite contra el reloj en rondas de trivia de 60 segundos.",
+      "atlasclue.features.heading": "Características",
+      "atlasclue.features.f1": "Expediente misterioso (Diario y Modo libre): identifica el país oculto en 6 intentos con un buscador rápido que ignora tildes, paneles de bandera, brújula, distancia y etiquetas de rasgos compartidos.",
+      "atlasclue.features.f2": "Trivia mundial de 60 s: compite en rondas de 4 opciones sobre banderas, monedas, capitales, fronteras y países sin salida al mar con opciones de la misma región y multiplicadores de racha.",
+      "atlasclue.features.f3": "Misterio diario: resuelve el mismo país diario que el resto del mundo, mejora tu tiempo, mantén tu racha de 7 días y comparte tus resultados sin destripes.",
+      "atlasclue.features.f4": "Pasaporte mundial: sella cada país resuelto de los 194 estados soberanos, explora banderas nítidas por continente y consulta tu distribución de intentos.",
+      "atlasclue.features.f5": "Google Play Games: compite en 4 marcadores, desbloquea 12 logros y sincroniza tu Pasaporte mundial entre dispositivos.",
+      "atlasclue.features.f6": "100 % sin conexión y bilingüe: atlas marítimo luminoso, respuesta táctil cuidada, español e inglés, créditos de código abierto para mledoze/countries y lipis/flag-icons, y compra opcional sin anuncios."
     }
   };
 
