@@ -26,6 +26,8 @@
       "meta.crowngrid.description": "Unlimited offline Queens logic puzzle with Auto-X, logic hints, and Daily 8×8.",
       "meta.atlasclue.title": "AtlasClue: World Country Quiz — Coria Games",
       "meta.atlasclue.description": "Offline flag quiz and country deduction with currencies, borders, and trivia.",
+      "meta.huerecall.title": "HueRecall: Color Memory Puzzle — Coria Games",
+      "meta.huerecall.description": "Offline visual color memory game with rotating grids, decoys, and Daily rounds.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -185,7 +187,28 @@
       "atlasclue.features.f3": "Daily Mystery Country: solve the same daily country as everyone else, race your fastest solve time, track your 7-day streak, and share spoiler-free results.",
       "atlasclue.features.f4": "World Passport Collection: stamp every solved country out of 194 sovereign states, browse crisp flags by continent, and review your guess distribution.",
       "atlasclue.features.f5": "Google Play Games: compete across 4 leaderboards, unlock 12 achievements, and sync your World Passport progress across devices.",
-      "atlasclue.features.f6": "100% offline and bilingual: daylight maritime atlas visuals, tactile haptics, English and Spanish support, open-source credits for mledoze/countries and lipis/flag-icons, and an optional ad-free upgrade."
+      "atlasclue.features.f6": "100% offline and bilingual: daylight maritime atlas visuals, tactile haptics, English and Spanish support, open-source credits for mledoze/countries and lipis/flag-icons, and an optional ad-free upgrade.",
+
+      "huerecall.status": "Closed Testing on Google Play",
+      "huerecall.title": "HueRecall: Color Memory Puzzle",
+      "huerecall.shortDescription": "Offline visual color memory game with rotating grids, decoys, and Daily rounds.",
+      "huerecall.cta.play": "View on Google Play",
+      "huerecall.screenshots.heading": "Screenshots",
+      "huerecall.screenshots.s1Alt": "HueRecall 5×5 multi-color mosaic illuminated during the memorization countdown",
+      "huerecall.screenshots.s2Alt": "HueRecall grid after fading to white as Coral and Teal tiles bloom back into place",
+      "huerecall.screenshots.s3Alt": "HueRecall 90-degree board rotation twist indicator mid-round",
+      "huerecall.screenshots.s4Alt": "HueRecall Daily 10-Round Recall Gauntlet with shared rounds, streak strip, and spoiler-free sharing",
+      "huerecall.screenshots.s5Alt": "HueRecall clean light-mode board with colorblind-friendly geometric emblems on every tile",
+      "huerecall.about.heading": "About HueRecall",
+      "huerecall.about.p1": "HueRecall is a calm, tactile visual color memory puzzle built for pure spatial focus with zero math. Watch a glowing mosaic illuminate across a crisp square grid, let every tile fade to blank white, and paint each hue back from memory.",
+      "huerecall.about.p2": "Start on focused 3×3 warmups and climb up to demanding 6×6 mosaics as escalating twists test your mental rotation and attention.",
+      "huerecall.features.heading": "Features",
+      "huerecall.features.f1": "Multi-color targeted recall: track up to four distinct hues (Coral, Teal, Amber, and Indigo) at the same time instead of a single color.",
+      "huerecall.features.f2": "Escalating board twists: ignore Slate Cross decoys, follow smooth 90-degree post-fade board turns, and memorize two-wave flashes.",
+      "huerecall.features.f3": "Daily 10-Round Recall Gauntlet: play the exact same daily rounds as everyone else, protect your 7-day streak, and share spoiler-free mosaic results.",
+      "huerecall.features.f4": "Colorblind-friendly by design: every hue pairs with a crisp geometric emblem (Circle, Diamond, Triangle, Square, and Cross) for clear visual parity.",
+      "huerecall.features.f5": "Google Play Games: compete across 3 leaderboards, unlock 14 achievements, and sync your progress across devices.",
+      "huerecall.features.f6": "100% offline with tactile polish: ceramic tiles, gentle pentatonic audio cues, responsive haptics, optional Flash Peek and Restore Heart perks, and an optional upgrade removing banners and between-game ads."
     },
 
     es: {
@@ -205,6 +228,8 @@
       "meta.crowngrid.description": "Puzle de reinas y coronas sin conexión con Auto-X, pistas y reto diario 8×8.",
       "meta.atlasclue.title": "AtlasClue: Países y banderas — Coria Games",
       "meta.atlasclue.description": "Adivina el país sin internet con banderas, monedas, fronteras y trivia mundial.",
+      "meta.huerecall.title": "HueRecall: Memoria de colores — Coria Games",
+      "meta.huerecall.description": "Juego de memoria visual sin internet con colores, giros de 90° y reto diario.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -364,7 +389,28 @@
       "atlasclue.features.f3": "Misterio diario: resuelve el mismo país diario que el resto del mundo, mejora tu tiempo, mantén tu racha de 7 días y comparte tus resultados sin destripes.",
       "atlasclue.features.f4": "Pasaporte mundial: sella cada país resuelto de los 194 estados soberanos, explora banderas nítidas por continente y consulta tu distribución de intentos.",
       "atlasclue.features.f5": "Google Play Games: compite en 4 marcadores, desbloquea 12 logros y sincroniza tu Pasaporte mundial entre dispositivos.",
-      "atlasclue.features.f6": "100 % sin conexión y bilingüe: atlas marítimo luminoso, respuesta táctil cuidada, español e inglés, créditos de código abierto para mledoze/countries y lipis/flag-icons, y compra opcional sin anuncios."
+      "atlasclue.features.f6": "100 % sin conexión y bilingüe: atlas marítimo luminoso, respuesta táctil cuidada, español e inglés, créditos de código abierto para mledoze/countries y lipis/flag-icons, y compra opcional sin anuncios.",
+
+      "huerecall.status": "Prueba cerrada en Google Play",
+      "huerecall.title": "HueRecall: Memoria de colores",
+      "huerecall.shortDescription": "Juego de memoria visual sin internet con colores, giros de 90° y reto diario.",
+      "huerecall.cta.play": "Ver en Google Play",
+      "huerecall.screenshots.heading": "Capturas de pantalla",
+      "huerecall.screenshots.s1Alt": "Mosaico multicolor de 5×5 en HueRecall iluminado durante la cuenta atrás de memorización",
+      "huerecall.screenshots.s2Alt": "Tablero de HueRecall tras pasar a blanco mientras vuelven a brillar las fichas Coral y Turquesa",
+      "huerecall.screenshots.s3Alt": "Indicador de giro de tablero de 90 grados en mitad de una ronda de HueRecall",
+      "huerecall.screenshots.s4Alt": "Reto diario de 10 rondas de HueRecall con rondas compartidas, racha y resultado sin destripes",
+      "huerecall.screenshots.s5Alt": "Tablero luminoso de HueRecall con emblemas geométricos para daltonismo en cada ficha",
+      "huerecall.about.heading": "Sobre HueRecall",
+      "huerecall.about.p1": "HueRecall es un puzle táctil de memoria visual y colores creado para entrenar la atención espacial sin matemáticas. Observa cómo se ilumina un mosaico sobre una cuadrícula clara, deja que todas las fichas pasen a blanco y vuelve a pintar cada color de memoria.",
+      "huerecall.about.p2": "Empieza en tableros iniciales de 3×3 y avanza hasta exigentes mosaicos de 6×6 mientras nuevos giros ponen a prueba tu rotación mental y concentración.",
+      "huerecall.features.heading": "Características",
+      "huerecall.features.f1": "Recuerdo multicolor: memoriza hasta cuatro tonos distintos a la vez (Coral, Turquesa, Ámbar e Índigo) en lugar de un único color.",
+      "huerecall.features.f2": "Giros progresivos de tablero: ignora los señuelos gris pizarra con cruz, sigue giros de 90 grados tras desaparecer los colores y retiene destellos en dos oleadas.",
+      "huerecall.features.f3": "Reto diario de 10 rondas: juega exactamente las mismas rondas diarias que el resto del mundo, mantén tu racha de 7 días y comparte tu mosaico sin destripes.",
+      "huerecall.features.f4": "Accesible desde el diseño: cada color incluye un emblema geométrico claro (círculo, rombo, triángulo, cuadrado y cruz) para distinguir todo de un vistazo.",
+      "huerecall.features.f5": "Google Play Games: compite en 3 marcadores, desbloquea 14 logros y sincroniza tu progreso entre dispositivos.",
+      "huerecall.features.f6": "100 % sin conexión y cuidado al detalle: fichas cerámicas, notas pentatónicas suaves, respuesta táctil, ayudas opcionales de vista rápida o recuperar vida y compra única para quitar banners y anuncios entre partidas."
     }
   };
 
