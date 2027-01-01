@@ -41,6 +41,7 @@
       "games.empty.title": "First titles in development.",
       "games.empty.body": "Our upcoming Android games are currently in production and will appear here as soon as they launch on Google Play.",
       "games.playCta": "Get on Google Play",
+      "games.learnMoreCta": "Learn more",
 
       "controls.language": "Select language",
       "controls.theme": "Colour theme",
@@ -243,6 +244,7 @@
       "games.empty.title": "Primeros títulos en desarrollo.",
       "games.empty.body": "Nuestros próximos juegos para Android están en producción y aparecerán aquí en cuanto se publiquen en Google Play.",
       "games.playCta": "Descargar en Google Play",
+      "games.learnMoreCta": "Más información",
 
       "controls.language": "Seleccionar idioma",
       "controls.theme": "Tema de color",
@@ -588,6 +590,9 @@
         card.appendChild(paragraph);
       }
 
+      var actions = document.createElement("div");
+      actions.className = "game-card-actions";
+
       if (game.packageId) {
         var cta = document.createElement("a");
         cta.className = "btn";
@@ -595,7 +600,23 @@
         cta.target = "_blank";
         cta.rel = "noopener";
         cta.textContent = translate("games.playCta", lang);
-        card.appendChild(cta);
+        actions.appendChild(cta);
+      }
+
+      if (game.slug) {
+        var learnMore = document.createElement("a");
+        learnMore.className = "btn btn-secondary";
+        learnMore.href = "/games/" + encodeURIComponent(game.slug) + "/";
+        learnMore.textContent = translate("games.learnMoreCta", lang);
+        var learnMoreTitle = gameTitle(game, lang);
+        if (learnMoreTitle) {
+          learnMore.setAttribute("aria-label", learnMore.textContent + ": " + learnMoreTitle);
+        }
+        actions.appendChild(learnMore);
+      }
+
+      if (actions.firstChild) {
+        card.appendChild(actions);
       }
 
       container.appendChild(card);
