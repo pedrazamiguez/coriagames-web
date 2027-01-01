@@ -85,7 +85,7 @@
       "terms.s5.title": "5. Contact",
       "terms.s5.body": "Questions about these terms? Email <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
 
-      "hexsweep.status": "Closed Testing on Google Play",
+      "hexsweep.status": "Available on Google Play",
       "hexsweep.title": "HexSweep: Hex Minesweeper",
       "hexsweep.shortDescription": "No-guess Minesweeper with Hex, Classic Square, and Daily Speedruns.",
       "hexsweep.cta.play": "View on Google Play",
@@ -287,7 +287,7 @@
       "terms.s5.title": "5. Contacto",
       "terms.s5.body": "¿Tienes dudas sobre estas condiciones? Escribe a <a href='mailto:hello@coriagames.eu'>hello@coriagames.eu</a>.",
 
-      "hexsweep.status": "Prueba cerrada en Google Play",
+      "hexsweep.status": "Disponible en Google Play",
       "hexsweep.title": "HexSweep: Buscaminas hexagonal",
       "hexsweep.shortDescription": "Buscaminas sin azar con tableros hexagonal y clásico y reto diario.",
       "hexsweep.cta.play": "Ver en Google Play",

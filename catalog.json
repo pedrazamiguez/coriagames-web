@@ -1,5 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T00:00:00Z",
-  "games": []
+  "updatedAt": "2027-01-01T00:00:00Z",
+  "games": [
+    {
+      "slug": "hexsweep",
+      "packageId": "eu.coriagames.hexsweep",
+      "active": true,
+      "iconUrl": "https://coriagames.eu/games/hexsweep/icon.png",
+      "title": {
+        "en": "HexSweep: Hex Minesweeper",
+        "es": "HexSweep: Buscaminas hexagonal"
+      },
+      "tagline": {
+        "en": "No-guess Minesweeper with Hex, Classic Square, and Daily Speedruns.",
+        "es": "Buscaminas sin azar con tableros hexagonal y clásico y reto diario."
+      },
+      "accentHex": "#005C55"
+    }
+  ]
 }
