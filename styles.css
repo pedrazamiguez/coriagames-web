@@ -383,6 +383,17 @@ a:hover {
   border: 1px solid var(--border);
 }
 
+.game-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.game-card-actions .btn {
+  margin-top: 0;
+}
+
 .screenshots-strip {
   display: grid;
   grid-auto-flow: column;
