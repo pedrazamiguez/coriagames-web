@@ -28,6 +28,8 @@
       "meta.atlasclue.description": "Offline flag quiz and country deduction with currencies, borders, and trivia.",
       "meta.huerecall.title": "HueRecall: Color Memory Puzzle — Coria Games",
       "meta.huerecall.description": "Offline visual color memory game with rotating grids, decoys, and Daily rounds.",
+      "meta.savetheshelf.title": "Save the Shelf: Word Guessing — Coria Games",
+      "meta.savetheshelf.description": "Offline cat word puzzle. Solve words from definitions before seven items fall.",
 
       "nav.games": "Games",
       "nav.privacy": "Privacy",
@@ -209,7 +211,33 @@
       "huerecall.features.f3": "Daily 10-Round Recall Gauntlet: play the exact same daily rounds as everyone else, protect your 7-day streak, and share spoiler-free mosaic results.",
       "huerecall.features.f4": "Colorblind-friendly by design: every hue pairs with a crisp geometric emblem (Circle, Diamond, Triangle, Square, and Cross) for clear visual parity.",
       "huerecall.features.f5": "Google Play Games: compete across 3 leaderboards, unlock 14 achievements, and sync your progress across devices.",
-      "huerecall.features.f6": "100% offline with tactile polish: ceramic tiles, gentle pentatonic audio cues, responsive haptics, optional Flash Peek and Restore Heart perks, and an optional upgrade removing banners and between-game ads."
+      "huerecall.features.f6": "100% offline with tactile polish: ceramic tiles, gentle pentatonic audio cues, responsive haptics, optional Flash Peek and Restore Heart perks, and an optional upgrade removing banners and between-game ads.",
+
+      "savetheshelf.status": "Closed Testing on Google Play",
+      "savetheshelf.title": "Save the Shelf: Word Guessing",
+      "savetheshelf.shortDescription": "Offline cat word puzzle. Solve words from definitions before seven items fall.",
+      "savetheshelf.cta.play": "View on Google Play",
+      "savetheshelf.challenge.pill": "Friend Challenge",
+      "savetheshelf.challenge.title": "You've been challenged to Save the Shelf!",
+      "savetheshelf.challenge.body": "Open this link on an Android device with Save the Shelf installed to play the secret word, or visit Google Play to install it once available.",
+      "savetheshelf.challenge.cta": "View on Google Play",
+      "savetheshelf.challenge.dismiss": "Dismiss",
+      "savetheshelf.screenshots.heading": "Screenshots",
+      "savetheshelf.screenshots.s1Alt": "Jacinta the tortoiseshell cat watching seven household items on an oak shelf during a word puzzle round",
+      "savetheshelf.screenshots.s2Alt": "Endless Streak multiplier and three-clean-solve shelf repair progress in Save the Shelf",
+      "savetheshelf.screenshots.s3Alt": "Challenge a Friend custom secret word link composer with an optional clue and no account required",
+      "savetheshelf.screenshots.s4Alt": "Daily 5-Word Gauntlet with shared daily words, streak tracking, and spoiler-free result sharing",
+      "savetheshelf.screenshots.s5Alt": "Bilingual English and Spanish offline word pack toggle with full Ñ and accent support",
+      "savetheshelf.about.heading": "About Save the Shelf",
+      "savetheshelf.about.p1": "Save the Shelf is a tactile offline cat word puzzle where every wrong letter sends another household treasure flying. Jacinta the tortoiseshell cat is perched beside seven items on a warm oak shelf: your coffee mug, cactus pot, Wi-Fi router, porcelain frog, retro lamp, snow globe, and goldfish bowl.",
+      "savetheshelf.about.p2": "Read the part of speech and dictionary definition right on screen, tap letters to reveal the hidden word, and pick up new bilingual vocabulary after each round.",
+      "savetheshelf.features.heading": "Features",
+      "savetheshelf.features.f1": "Endless Streak and shelf repair: build score multipliers and solve three words in a row without misses to restore a broken shelf item.",
+      "savetheshelf.features.f2": "Daily 5-Word Gauntlet: five fresh words every day, identical for everyone, with streak tracking and spoiler-free result sharing.",
+      "savetheshelf.features.f3": "Challenge a Friend: create a shareable link with your own secret word and an optional clue, with zero account needed.",
+      "savetheshelf.features.f4": "English and Spanish offline packs: switch anytime between English and Spanish dictionaries with full support for Ñ and Spanish accents.",
+      "savetheshelf.features.f5": "Helpful optional tools and tactile feedback: use Vowel Scan for a hint, Glue It Back once per Endless run, plus handcrafted audio, haptics, and Google Play Games leaderboards and achievements.",
+      "savetheshelf.features.f6": "Play anywhere with a fair ad-free option: quick offline sessions with a one-time Remove Ads purchase that removes banners and between-game ads while keeping optional reward videos available."
     },
 
     es: {
@@ -231,6 +259,8 @@
       "meta.atlasclue.description": "Adivina el país sin internet con banderas, monedas, fronteras y trivia mundial.",
       "meta.huerecall.title": "HueRecall: Memoria de colores — Coria Games",
       "meta.huerecall.description": "Juego de memoria visual sin internet con colores, giros de 90° y reto diario.",
+      "meta.savetheshelf.title": "Que no Caiga: Adivina palabras — Coria Games",
+      "meta.savetheshelf.description": "Adivina palabras por su definición y salva los siete objetos de la balda.",
 
       "nav.games": "Juegos",
       "nav.privacy": "Privacidad",
@@ -412,7 +442,33 @@
       "huerecall.features.f3": "Reto diario de 10 rondas: juega exactamente las mismas rondas diarias que el resto del mundo, mantén tu racha de 7 días y comparte tu mosaico sin destripes.",
       "huerecall.features.f4": "Accesible desde el diseño: cada color incluye un emblema geométrico claro (círculo, rombo, triángulo, cuadrado y cruz) para distinguir todo de un vistazo.",
       "huerecall.features.f5": "Google Play Games: compite en 3 marcadores, desbloquea 14 logros y sincroniza tu progreso entre dispositivos.",
-      "huerecall.features.f6": "100 % sin conexión y cuidado al detalle: fichas cerámicas, notas pentatónicas suaves, respuesta táctil, ayudas opcionales de vista rápida o recuperar vida y compra única para quitar banners y anuncios entre partidas."
+      "huerecall.features.f6": "100 % sin conexión y cuidado al detalle: fichas cerámicas, notas pentatónicas suaves, respuesta táctil, ayudas opcionales de vista rápida o recuperar vida y compra única para quitar banners y anuncios entre partidas.",
+
+      "savetheshelf.status": "Prueba cerrada en Google Play",
+      "savetheshelf.title": "Que no Caiga: Adivina palabras",
+      "savetheshelf.shortDescription": "Adivina palabras por su definición y salva los siete objetos de la balda.",
+      "savetheshelf.cta.play": "Ver en Google Play",
+      "savetheshelf.challenge.pill": "Reto entre amigos",
+      "savetheshelf.challenge.title": "¡Te han retado en Que no Caiga!",
+      "savetheshelf.challenge.body": "Abre este enlace en un móvil Android con Que no Caiga instalado para adivinar la palabra secreta, o visita Google Play para instalarlo cuando esté disponible.",
+      "savetheshelf.challenge.cta": "Ver en Google Play",
+      "savetheshelf.challenge.dismiss": "Cerrar",
+      "savetheshelf.screenshots.heading": "Capturas de pantalla",
+      "savetheshelf.screenshots.s1Alt": "La gata Jacinta vigilando siete objetos sobre una balda de roble durante una partida de Que no Caiga",
+      "savetheshelf.screenshots.s2Alt": "Multiplicador de racha en Modo libre y progreso para reparar un objeto tras tres palabras sin fallos",
+      "savetheshelf.screenshots.s3Alt": "Creador de enlaces de Reto entre amigos con palabra secreta y pista opcional, sin registro",
+      "savetheshelf.screenshots.s4Alt": "Reto diario de 5 palabras iguales para todos, con racha diaria y resultados sin destripes",
+      "savetheshelf.screenshots.s5Alt": "Selector de diccionarios bilingües sin conexión en español e inglés con soporte para la Ñ y las tildes",
+      "savetheshelf.about.heading": "Sobre Que no Caiga",
+      "savetheshelf.about.p1": "Que no Caiga es un puzle de palabras con gato y sin conexión donde cada letra fallada tira otro objeto de la estantería. La gata Jacinta vigila siete objetos sobre una balda de roble: la taza de café, la maceta de cactus, el router wifi, la rana de porcelana, la lámpara retro, la bola de nieve y la pecera.",
+      "savetheshelf.about.p2": "Consulta la categoría gramatical y la definición de diccionario en pantalla, pulsa letras para descubrir la palabra oculta y aprende vocabulario bilingüe al terminar cada ronda.",
+      "savetheshelf.features.heading": "Características",
+      "savetheshelf.features.f1": "Modo libre y reparación de balda: sube tu multiplicador de puntos y resuelve tres palabras seguidas sin fallos para recuperar un objeto roto.",
+      "savetheshelf.features.f2": "Reto diario de 5 palabras: cinco palabras nuevas cada día, iguales para todo el mundo, con racha diaria y resultados listos para compartir sin destripes.",
+      "savetheshelf.features.f3": "Reto entre amigos: crea un enlace con tu propia palabra secreta y una pista opcional, sin registro.",
+      "savetheshelf.features.f4": "Paquetes bilingües sin conexión: cambia cuando quieras entre diccionarios en español e inglés con soporte completo para la Ñ y las tildes.",
+      "savetheshelf.features.f5": "Ayudas opcionales y respuesta táctil: usa el escáner vocal para una pista, pega la pecera una vez por partida en Modo libre y disfruta de sonido nítido, vibración háptica y marcadores y logros de Google Play Games.",
+      "savetheshelf.features.f6": "Partidas rápidas sin conexión y opción sin anuncios justa: una compra única elimina banners y anuncios entre partidas, manteniendo opcionales los vídeos de recompensa."
     }
   };
 
@@ -665,11 +721,50 @@
     if (themePreference() === "system") applyTheme("system", false);
   }
 
+  var CHALLENGE_TOKEN_PATTERN = /^[A-Za-z0-9_-]{1,256}$/;
+
+  function hasChallengeToken(search) {
+    if (!search || search.length < 3) return false;
+    var rawValue = "";
+    if (typeof window.URLSearchParams === "function") {
+      rawValue = new window.URLSearchParams(search).get("c") || "";
+    } else {
+      var query = search.charAt(0) === "?" ? search.slice(1) : search;
+      var pairs = query.split("&");
+      for (var i = 0; i < pairs.length; i++) {
+        var idx = pairs[i].indexOf("=");
+        if (idx > 0 && pairs[i].slice(0, idx) === "c") {
+          rawValue = pairs[i].slice(idx + 1);
+          break;
+        }
+      }
+    }
+    var trimmed = rawValue.replace(/^\s+|\s+$/g, "");
+    return CHALLENGE_TOKEN_PATTERN.test(trimmed);
+  }
+
+  function initChallengeBanner() {
+    var banner = document.getElementById("challenge-banner");
+    if (!banner) return;
+
+    if (hasChallengeToken(window.location.search)) {
+      banner.hidden = false;
+    }
+
+    var dismissButton = banner.querySelector("[data-challenge-dismiss]");
+    if (dismissButton) {
+      dismissButton.addEventListener("click", function () {
+        banner.hidden = true;
+      });
+    }
+  }
+
   function init() {
     currentLang = detectLang();
     setLanguage(currentLang, false);
     applyTheme(themePreference(), false);
     bindControls();
+    initChallengeBanner();
     setCurrentYear();
     loadCatalog();
 

@@ -424,6 +424,48 @@ a:hover {
   margin-bottom: 10px;
 }
 
+.challenge-banner {
+  margin-top: 20px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  box-shadow: var(--shadow-card);
+}
+
+.challenge-banner[hidden] {
+  display: none;
+}
+
+.challenge-banner-body .pill {
+  background: var(--surface-card);
+  margin-bottom: 10px;
+}
+
+.challenge-banner h2 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.challenge-banner p {
+  margin: 0;
+  color: var(--ink-prose);
+  max-width: 60ch;
+}
+
+.challenge-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.challenge-banner-actions .btn {
+  margin-top: 0;
+  min-height: 44px;
+}
+
 /* Footer ------------------------------------------------------------- */
 
 .site-footer {
