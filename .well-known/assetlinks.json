@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "eu.coriagames.savetheshelf",
+      "sha256_cert_fingerprints": [
+        "3A:41:1C:E7:51:DD:A2:08:E4:8B:F6:BB:D6:86:B4:C6:72:88:45:AA:6D:63:B0:A8:3C:79:05:C8:5E:AE:79:67",
+        "4C:49:FF:34:9E:5E:09:37:EF:B2:69:51:B1:10:55:4A:99:12:9C:93:75:1E:49:F9:44:EA:B6:D8:16:85:08:0D",
+        "5D:AE:A1:BD:84:8C:57:FA:23:A6:BF:A5:27:64:31:18:AD:F2:69:E2:96:05:AE:2B:8C:13:F3:0E:59:F5:A2:08",
+        "88:5C:A8:E8:EC:E9:11:66:3F:2C:AD:E4:0C:CB:16:54:04:59:7F:69:E3:02:99:6A:C5:47:37:D6:C6:44:8E:57"
+      ]
+    }
+  }
+]
